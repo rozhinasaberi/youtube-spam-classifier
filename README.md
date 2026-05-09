@@ -8,6 +8,8 @@ This project analyzes comment text from YouTube and builds a classifier that can
 
 This is an **AI / machine learning NLP project** built as a Python script rather than a deployed web app.
 
+The repository now also includes a **Streamlit app** entrypoint in `app.py` so the classifier can be deployed interactively.
+
 ## Approach
 
 The project uses:
@@ -45,6 +47,8 @@ The script includes:
 
 ## Main Files
 
+- `app.py` - Streamlit app for interactive spam classification
+- `requirements.txt` - deployment dependencies
 - `YoutubeSpamClassifier/YoutubeSpamClassifier.py` - main NLP pipeline
 - `YoutubeSpamClassifier/Youtube02-KatyPerry.csv` - dataset used by the script
 - `NLP Project Report (1).pdf` - project report
@@ -53,8 +57,13 @@ The script includes:
 ## Run Locally
 
 ```bash
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+If you want to run the original script version instead, you can still use:
+
+```bash
 cd YoutubeSpamClassifier
 python YoutubeSpamClassifier.py
 ```
-
-If NLTK stopwords are not installed yet, the script will download them automatically.
